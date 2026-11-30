@@ -1,2 +1,5 @@
-# bhavya
-Digital visiting card — Bhavya [cb:a1d485c8-55ec-4446-8d38-0a48fb485fe6]
+# Bhavya — Digital Visiting Card
+
+Live site: https://tachyonintelligence-cmd.github.io/bhavya/
+
+Generated and published automatically by Digital Card Builder. Edit the card in the builder and republish rather than editing these files by hand.
